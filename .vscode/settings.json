@@ -1,0 +1,7 @@
+{
+    "markdown.extension.toc.updateOnSave": false,
+    "markdown-preview-enhanced.previewTheme": "github-dark.css",
+    "cSpell.words": [
+        "pyproject"
+    ]
+}
