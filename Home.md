@@ -18,3 +18,7 @@ Create your own project by click the `Use this template` on GitHub.
 [Configure](Configure) your project.
 
 [Import](Import) data.
+
+[Build](Building) your project.
+
+[Search](Searching) using the CLI.
