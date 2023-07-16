@@ -1,6 +1,19 @@
-# Configure Project
-
 <!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=4 orderedList=false} -->
+
+<!-- code_chunk_output -->
+
+- [PYPROJECT.TOML](#pyprojecttoml)
+  - [[CUSTOM.METADATA]](#custommetadata)
+    - [PKG_OUT_NAME](#pkg_out_name)
+    - [ENTRY_POINT_NAME](#entry_point_name)
+    - [BUILD_DIR](#build_dir)
+    - [BUILD_README](#build_readme)
+    - [BUILD_LICENSE](#build_license)
+  - [[TOOL.POETRY]](#toolpoetry)
+- [Adding Packages](#adding-packages)
+- [CONFIG.JSON](#configjson)
+
+<!-- /code_chunk_output -->
 
 
 
@@ -80,4 +93,4 @@ No extra packages are needed to run this template as is.
 
 ## CONFIG.JSON
 
-See [Config.json](config.json.md) docs.
+See [Config.json](config.json) docs.
