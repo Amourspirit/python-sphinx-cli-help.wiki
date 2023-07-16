@@ -2,21 +2,20 @@
 
 <!-- code_chunk_output -->
 
-- [CONFIG.JSON FILE](#configjson-file)
-  - [Config Sections](#config-sections)
-    - [URL_PREFIX](#url_prefix)
-    - [RESOURCE_DIR](#resource_dir)
-    - [OPEN_IN_BROWSER](#open_in_browser)
-    - [PRINT_URL](#print_url)
-    - [MAX_RESULTS_DEFAULT](#max_results_default)
-    - [DB_VERSION](#db_version)
-    - [DB_NAME](#db_name)
-    - [DB_NOT_NAME](#db_not_name)
-    - [DB_NOT_DOMAIN](#db_not_domain)
-    - [DB_NOT_ROLE](#db_not_role)
-    - [ROLES](#roles)
-    - [DOMAINS](#domains)
-  - [Example Config](#example-config)
+- [Config Sections](#config-sections)
+  - [URL_PREFIX](#url_prefix)
+  - [RESOURCE_DIR](#resource_dir)
+  - [OPEN_IN_BROWSER](#open_in_browser)
+  - [PRINT_URL](#print_url)
+  - [MAX_RESULTS_DEFAULT](#max_results_default)
+  - [DB_VERSION](#db_version)
+  - [DB_NAME](#db_name)
+  - [DB_NOT_NAME](#db_not_name)
+  - [DB_NOT_DOMAIN](#db_not_domain)
+  - [DB_NOT_ROLE](#db_not_role)
+  - [ROLES](#roles)
+  - [DOMAINS](#domains)
+- [Example Config](#example-config)
 
 <!-- /code_chunk_output -->
 
