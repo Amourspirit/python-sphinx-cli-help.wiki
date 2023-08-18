@@ -3,7 +3,7 @@
 <!-- code_chunk_output -->
 
 - [PYPROJECT.TOML](#pyprojecttoml)
-  - [[CUSTOM.METADATA]](#custommetadata)
+  - [TOOL.TEMPLATE.METADATA](#tooltemplatemetadata)
     - [PKG_OUT_NAME](#pkg_out_name)
     - [ENTRY_POINT_NAME](#entry_point_name)
     - [BUILD_DIR](#build_dir)
@@ -27,9 +27,9 @@ This file is used to configure options specific to building your project.
 
 There are two sections that require configuring for your project.
 
-### [CUSTOM.METADATA]
+### [TOOL.TEMPLATE.METADATA]
 
-The `[custom.metadata]` configures options specific to your project.
+The `[tool.template.metadata]` configures options specific to your project.
 
 #### PKG_OUT_NAME
 
