@@ -17,4 +17,4 @@ Do not run `poetry build` directly as this will build the project ignoring confi
 
 ## Publish
 
-Once your project is built the normal `poetry publish` commands can be used.
+Once your project is built enter into the build directory, `cd build`, and now the normal `poetry publish` commands can be used.
